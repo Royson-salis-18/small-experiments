@@ -1,21 +1,29 @@
-# Small Experiments
+# Small Experiments (`small-experiments`)
 
-A curated collection of small web, Python, C, and Java coding experiments and standalone utility snippets.
+A collection of standalone frontend, Python, C, and Java experiments and mini-utilities.
 
-**Tech Stack:** HTML, CSS, JavaScript, Python, C, Java
+---
 
-## How to Run
+## Architecture
 
-Open any `.html` project directly in a browser, or run individual `.py` / `.c` / `.java` files inside their respective folders.
+![Architecture](docs/architecture.svg)
+
+---
 
 ## Included Experiments
 
-- **`js-calculator/`** — Web-based JavaScript calculator with history view.
-- **`js-clock/`** — Analog clock built with HTML, CSS, and vanilla JavaScript.
-- **`flappy-bird-neuroevolution/`** — Canvas Flappy Bird clone with a neural-network evolution experiment.
-- **`material-dashboard-login/`** — Material-style dashboard and login UI layout.
-- **`amg-landing-page/`** — Animated AMG landing page with looping video background.
-- **`timed-cards-opening/`** — GSAP timed cards opening landing page animation.
-- **`python-mini-scripts/`** — CLI Tic-Tac-Toe game (`tick_tack_toe.py`) and text-to-speech test (`speaker.py`).
-- **`java-snippets/`** — Java LeetCode Two Sum (`Solution.java`) and multithreaded Jsoup scraper (`MultiThreadedWebScraper.java`).
-- **`snippets/`** — Standalone C (`hello_world.c`, `distance_converter.c`), JS (`current_hour.js`), and OpenCV (`webcam_edge_detection.py`) scripts.
+- **`amg-landing-page/`** — Automotive landing page with MP4 video background (`car.mp4`)
+- **`flappy-bird-neuroevolution/`** — Neuroevolution AI game experiment (`learning.js`, `main.js`)
+- **`js-calculator/`** — JavaScript calculator with history view (`calc.js`, `hist.js`)
+- **`js-clock/`** — Analog/digital clock in HTML, CSS, and JS
+- **`material-dashboard-login/`** — Material-style login UI (`loginpage.html`)
+- **`timed-cards-opening/`** — Timed card reveal animation UI
+- **`python-mini-scripts/`** — `tick_tack_toe.py`, `speaker.py`
+- **`java-snippets/`** — `MultiThreadedWebScraper.java`, `Solution.java`
+- **`snippets/`** — `webcam_edge_detection.py`, `distance_converter.c`, `hello_world.c`, `current_hour.js`
+
+---
+
+## Usage
+
+Open any `.html` experiment directly in a browser (or via `python3 -m http.server`), or run individual `.py`, `.c`, or `.java` files inside their folders.
